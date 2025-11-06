@@ -10,7 +10,7 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "parcel": "^2.16.0",
+    "parcel": "^2.16.1",
     "typescript": "^5.9.3"
   }
 }
