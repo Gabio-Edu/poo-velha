@@ -91,6 +91,7 @@ export class Jogo{
     private auxVerificaVitoria(s1:string|undefined, s2:string|undefined, s3:string|undefined):Jogador|null{
         if(s1 != undefined && s1 == s2 && s2 == s3){
             if(this.jogador1.getSimbolo() == s1){
+                this.tabuleiro.resetTable()
                 return this.jogador1;
             }else{
                 return this.jogador2;

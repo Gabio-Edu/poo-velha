@@ -33,6 +33,7 @@ export class Tabuleiro{
      * resetTable
      */
     public resetTable() {
+        this.posicoes=[]
         for(let i = 0; i < 9; i++){
             this.posicoes.push(undefined);
         }
