@@ -40,10 +40,10 @@ export class UI{
     private addicionarEventLIstener(jogo : Jogo) {
         let linhasDEids : Array<string[]> = [["a","b","c"],["d","e","f"],["g","h","i"]];
         linhasDEids.forEach(linhaDEids=>{
-            let linha : number= linhasDEids.indexOf(linhaDEids);
+            let linha : number= linhasDEids.indexOf(linhaDEids)+1;
             linhaDEids.forEach(id=>{
                 let button : HTMLButtonElement = document.getElementById(id) as HTMLButtonElement;
-                let coluna : number = linhaDEids.indexOf(id);
+                let coluna : number = linhaDEids.indexOf(id)+1;
                 console.log(button)
                 button.addEventListener("click",(ev:MouseEvent)=>{
                     jogo.fazerJogada(linha,coluna)
