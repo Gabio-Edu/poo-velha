@@ -70,10 +70,10 @@ export class Jogo{
 
         //verificar empate
         if(this.verificarEmpate()){
+                this.tabuleiro.resetTable()
             return 'empate';
         }
         
-
         return 'continua';
     }
 
@@ -94,6 +94,7 @@ export class Jogo{
                 this.tabuleiro.resetTable()
                 return this.jogador1;
             }else{
+                this.tabuleiro.resetTable()
                 return this.jogador2;
             }
         }
@@ -131,7 +132,10 @@ export class Jogo{
             this.jogadorAtual = this.jogador1;
         }
     }
-
+    /**
+     * resetTable
+     */
+    
 
 
 }

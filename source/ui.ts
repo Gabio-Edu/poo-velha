@@ -52,7 +52,11 @@ export class UI{
                     }
                     let resultado = jogo.verificarVitoriaEmpateContinua();
                     if(resultado == 'empate'){
-                        alert('O jogo terminou em empate!');
+                        for(let linha of linhasDEids ){
+                            for(let id of linha){
+                                this.resetButton(document.getElementById(id) as HTMLButtonElement)
+                            }
+                        }alert('O jogo terminou em empate!');
                     }else{
                         alert((resultado as Jogador).getNome() + ' é o vencedor!');
                         for(let linha of linhasDEids ){
