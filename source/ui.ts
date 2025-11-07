@@ -43,13 +43,29 @@ export class UI{
             let linha : number= linhasDEids.indexOf(linhaDEids)+1;
             linhaDEids.forEach(id=>{
                 let button : HTMLButtonElement = document.getElementById(id) as HTMLButtonElement;
+                this.resetButton(button);
                 let coluna : number = linhaDEids.indexOf(id)+1;
                 console.log(button)
                 button.addEventListener("click",(ev:MouseEvent)=>{
-                    jogo.fazerJogada(linha,coluna)
-                    button.innerHTML=jogo.getJogadorAtual().getSimbolo();
+                    if(jogo.fazerJogada(linha,coluna)){
+                        button.innerHTML=jogo.getJogadorAtual().getSimbolo();
+                    }
+                    let resultado = jogo.verificarVitoriaEmpateContinua();
+                    if(resultado == 'empate'){
+                        alert('O jogo terminou em empate!');
+                    }else{
+                        alert((resultado as Jogador).getNome() + ' é o vencedor!');
+                        for(let linha of linhasDEids ){
+                            for(let id of linha){
+                                this.resetButton(document.getElementById(id) as HTMLButtonElement)
+                            }
+                        }
+                    }
                 })              
             })
         })
+    }
+    private resetButton(button:HTMLButtonElement) {
+        button.innerHTML="#"
     }
 }
