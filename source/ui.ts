@@ -28,5 +28,18 @@ export class UI{
             alert((resultado as Jogador).getNome() + ' é o vencedor!');
         }
     }
-    startHTML(){}
+    startHTML(){
+        let nomeJogador1 : string = prompt('Qual é o nome do Jogador 1?')!;
+        let nomeJogador2 : string = prompt('Qual é o nome do Jogador 2?')!;
+        let jogador1 : Jogador= new Jogador(nomeJogador1,'x');
+        let jogador2 : Jogador= new Jogador(nomeJogador2,'o');
+        let jogo : Jogo= new Jogo(jogador1,jogador2);
+        let ids : string[] = ["a","b","c","d","e","f","g","h","i"];
+        ids.forEach(id=>{
+            let button : HTMLButtonElement=document.getElementById(id) as HTMLButtonElement;
+            button.addEventListener("click",(ev:MouseEvent)=>{
+                
+            })
+        })
+    }
 }
