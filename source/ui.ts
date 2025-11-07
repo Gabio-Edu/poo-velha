@@ -3,7 +3,7 @@ import { Jogo } from "./jogo";
 
 export class UI{
 
-    start(){
+    startPOPUP(){
         let nomeJogador1 : string = prompt('Qual é o nome do Jogador 1?')!;
         let nomeJogador2 : string = prompt('Qual é o nome do Jogador 2?')!;
         let jogador1 = new Jogador(nomeJogador1,'x');
@@ -28,4 +28,5 @@ export class UI{
             alert((resultado as Jogador).getNome() + ' é o vencedor!');
         }
     }
+    startHTML(){}
 }
