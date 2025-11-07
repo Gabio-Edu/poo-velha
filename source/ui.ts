@@ -34,11 +34,21 @@ export class UI{
         let jogador1 : Jogador= new Jogador(nomeJogador1,'x');
         let jogador2 : Jogador= new Jogador(nomeJogador2,'o');
         let jogo : Jogo= new Jogo(jogador1,jogador2);
-        let ids : string[] = ["a","b","c","d","e","f","g","h","i"];
-        ids.forEach(id=>{
-            let button : HTMLButtonElement=document.getElementById(id) as HTMLButtonElement;
-            button.addEventListener("click",(ev:MouseEvent)=>{
-                
+        this.addicionarEventLIstener(jogo);
+        
+    }
+    private addicionarEventLIstener(jogo : Jogo) {
+        let linhasDEids : Array<string[]> = [["a","b","c"],["d","e","f"],["g","h","i"]];
+        linhasDEids.forEach(linhaDEids=>{
+            let linha : number= linhasDEids.indexOf(linhaDEids);
+            linhaDEids.forEach(id=>{
+                let button : HTMLButtonElement = document.getElementById(id) as HTMLButtonElement;
+                let coluna : number = linhaDEids.indexOf(id);
+                console.log(button)
+                button.addEventListener("click",(ev:MouseEvent)=>{
+                    jogo.fazerJogada(linha,coluna)
+                    button.innerHTML=jogo.getJogadorAtual().getSimbolo();
+                })              
             })
         })
     }
