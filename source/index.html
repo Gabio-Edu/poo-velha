@@ -4,9 +4,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        /* Remove marcadores e centraliza o conteúdo do OL */
+ol {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Remove marcadores do UL e deixa os itens em linha */
+ul {
+    list-style: none;
+    display: inline;
+    padding: 0;
+    margin: 0;
+}
+
+/* Botões com fundo branco e borda preta */
+button {
+    width: 70px;
+    height: 70px;
+    font-size: 30px;
+    background-color: white;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+    </style>
 </head>
 <body>
-    
+    <ol>
+        <li>
+            <ul>
+                <li><button id="a">#</button></li>
+                <li><button id="b">#</button></li>
+                <li><button id="c">#</button></li>
+            </ul>
+        </li>
+        <li>
+            <ul>
+                <li><button id="d">#</button></li>
+                <li><button id="e">#</button></li>
+                <li><button id="f">#</button></li>
+            </ul>
+        </li>
+        <li>
+            <ul>
+                <li><button id="g">#</button></li>
+                <li><button id="h">#</button></li>
+                <li><button id="i">#</button></li>
+            </ul>
+        </li>
+    </ol>
 
     <script type="module" src="./index.ts"></script>
 </body>

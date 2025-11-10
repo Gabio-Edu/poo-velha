@@ -70,10 +70,10 @@ export class Jogo{
 
         //verificar empate
         if(this.verificarEmpate()){
+                this.tabuleiro.resetTable()
             return 'empate';
         }
         
-
         return 'continua';
     }
 
@@ -91,8 +91,10 @@ export class Jogo{
     private auxVerificaVitoria(s1:string|undefined, s2:string|undefined, s3:string|undefined):Jogador|null{
         if(s1 != undefined && s1 == s2 && s2 == s3){
             if(this.jogador1.getSimbolo() == s1){
+                this.tabuleiro.resetTable()
                 return this.jogador1;
             }else{
+                this.tabuleiro.resetTable()
                 return this.jogador2;
             }
         }
@@ -130,7 +132,10 @@ export class Jogo{
             this.jogadorAtual = this.jogador1;
         }
     }
-
+    /**
+     * resetTable
+     */
+    
 
 
 }

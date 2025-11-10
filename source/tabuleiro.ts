@@ -29,5 +29,14 @@ export class Tabuleiro{
         let posicao = (linha-1)*3 + (coluna-1);
         return this.posicoes[posicao];
     }
+    /**
+     * resetTable
+     */
+    public resetTable() {
+        this.posicoes=[]
+        for(let i = 0; i < 9; i++){
+            this.posicoes.push(undefined);
+        }
+    }
 
 }

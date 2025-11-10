@@ -2,6 +2,6 @@ import { Tabuleiro } from "./tabuleiro";
 import { UI } from "./ui";
 
 let ui = new UI();
-ui.start();
+ui.startHTML();
 
 let tabuleiro = new Tabuleiro();
